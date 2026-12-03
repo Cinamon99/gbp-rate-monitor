@@ -3,60 +3,6 @@
     {
       "currency": "GBP",
       "currency_name": "英镑",
-      "sell_rate": 913.64,
-      "pub_time": "02:49:45",
-      "timestamp": "2026-09-04T04:29:37.654247+08:00",
-      "fetch_time": "2026-09-04 04:29:37",
-      "date": "2026-09-04"
-    },
-    {
-      "currency": "GBP",
-      "currency_name": "英镑",
-      "sell_rate": 912.77,
-      "pub_time": "06:40:38",
-      "timestamp": "2026-09-04T06:44:28.390667+08:00",
-      "fetch_time": "2026-09-04 06:44:28",
-      "date": "2026-09-04"
-    },
-    {
-      "currency": "GBP",
-      "currency_name": "英镑",
-      "sell_rate": 912.97,
-      "pub_time": "07:52:26",
-      "timestamp": "2026-09-04T08:26:23.540128+08:00",
-      "fetch_time": "2026-09-04 08:26:23",
-      "date": "2026-09-04"
-    },
-    {
-      "currency": "GBP",
-      "currency_name": "英镑",
-      "sell_rate": 912.63,
-      "pub_time": "12:51:16",
-      "timestamp": "2026-09-04T12:52:47.680067+08:00",
-      "fetch_time": "2026-09-04 12:52:47",
-      "date": "2026-09-04"
-    },
-    {
-      "currency": "GBP",
-      "currency_name": "英镑",
-      "sell_rate": 911.81,
-      "pub_time": "17:06:17",
-      "timestamp": "2026-09-04T17:08:09.651857+08:00",
-      "fetch_time": "2026-09-04 17:08:09",
-      "date": "2026-09-04"
-    },
-    {
-      "currency": "GBP",
-      "currency_name": "英镑",
-      "sell_rate": 910.6,
-      "pub_time": "21:26:18",
-      "timestamp": "2026-09-04T21:28:43.893653+08:00",
-      "fetch_time": "2026-09-04 21:28:43",
-      "date": "2026-09-04"
-    },
-    {
-      "currency": "GBP",
-      "currency_name": "英镑",
       "sell_rate": 911.02,
       "pub_time": "00:00:05",
       "timestamp": "2026-09-07T02:00:17.795761+08:00",
@@ -2807,10 +2753,19 @@
       "timestamp": "2026-12-03T02:23:09.055155+08:00",
       "fetch_time": "2026-12-03 02:23:09",
       "date": "2026-12-03"
+    },
+    {
+      "currency": "GBP",
+      "currency_name": "英镑",
+      "sell_rate": 867.68,
+      "pub_time": "02:50:53",
+      "timestamp": "2026-12-04T03:45:44.151147+08:00",
+      "fetch_time": "2026-12-04 03:45:44",
+      "date": "2026-12-04"
     }
   ],
-  "last_alert_rate": 870.05,
-  "last_alert_time": "2026-11-30T22:33:50.583051+08:00",
+  "last_alert_rate": 867.68,
+  "last_alert_time": "2026-12-04T03:45:44.151147+08:00",
   "alerts": [
     {
       "time": "2026-07-09 14:40:32",
@@ -3060,6 +3015,11 @@
     {
       "time": "2026-11-30 22:33:50",
       "rate": 870.05,
+      "threshold": 1000.0
+    },
+    {
+      "time": "2026-12-04 03:45:44",
+      "rate": 867.68,
       "threshold": 1000.0
     }
   ]
