@@ -1,8 +1,8 @@
 {
-  "current_rate": 870.82,
+  "current_rate": 872.27,
   "threshold": 1000.0,
-  "pub_time": "22:49:47",
-  "fetch_time": "2026-12-08 22:55:45",
+  "pub_time": "06:50:13",
+  "fetch_time": "2026-12-09 09:01:44",
   "is_below_threshold": true,
-  "updated_at": "2026-12-08T22:55:45.288720+08:00"
+  "updated_at": "2026-12-09T09:01:44.648653+08:00"
 }

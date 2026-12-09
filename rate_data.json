@@ -3,42 +3,6 @@
     {
       "currency": "GBP",
       "currency_name": "英镑",
-      "sell_rate": 912.23,
-      "pub_time": "23:05:58",
-      "timestamp": "2026-09-09T23:06:43.241727+08:00",
-      "fetch_time": "2026-09-09 23:06:43",
-      "date": "2026-09-09"
-    },
-    {
-      "currency": "GBP",
-      "currency_name": "英镑",
-      "sell_rate": 913.13,
-      "pub_time": "02:26:48",
-      "timestamp": "2026-09-10T02:31:33.755043+08:00",
-      "fetch_time": "2026-09-10 02:31:33",
-      "date": "2026-09-10"
-    },
-    {
-      "currency": "GBP",
-      "currency_name": "英镑",
-      "sell_rate": 912.74,
-      "pub_time": "02:48:23",
-      "timestamp": "2026-09-10T05:07:11.741132+08:00",
-      "fetch_time": "2026-09-10 05:07:11",
-      "date": "2026-09-10"
-    },
-    {
-      "currency": "GBP",
-      "currency_name": "英镑",
-      "sell_rate": 912.74,
-      "pub_time": "05:30:00",
-      "timestamp": "2026-09-10T07:10:44.242617+08:00",
-      "fetch_time": "2026-09-10 07:10:44",
-      "date": "2026-09-10"
-    },
-    {
-      "currency": "GBP",
-      "currency_name": "英镑",
       "sell_rate": 912.81,
       "pub_time": "07:57:29",
       "timestamp": "2026-09-10T09:02:47.259655+08:00",
@@ -2645,6 +2609,15 @@
       "timestamp": "2026-12-08T22:55:45.287905+08:00",
       "fetch_time": "2026-12-08 22:55:45",
       "date": "2026-12-08"
+    },
+    {
+      "currency": "GBP",
+      "currency_name": "英镑",
+      "sell_rate": 872.27,
+      "pub_time": "06:50:13",
+      "timestamp": "2026-12-09T09:01:44.647790+08:00",
+      "fetch_time": "2026-12-09 09:01:44",
+      "date": "2026-12-09"
     }
   ],
   "last_alert_rate": 865.61,
